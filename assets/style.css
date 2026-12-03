@@ -176,7 +176,8 @@ body, .sidebar, .topbar, .search, .stat, .card, .file-bar, .tree, .code-viewer,
 }
 .theme-btn:hover { border-color: var(--accent); }
 .theme-btn:active { transform: rotate(180deg); transition: transform var(--mid) var(--ease); }
-.view { padding: 24px 22px 60px; max-width: 1100px; width: 100%; }
+/* Fill wide screens; past 1600px the content stays centered instead of hugging the left. */
+.view { padding: 24px 28px 60px; max-width: 1600px; width: 100%; margin: 0 auto; }
 .view.enter > * {
   animation: fadeUp 0.38s var(--ease) backwards;
   animation-delay: calc(var(--i, 0) * 60ms);
