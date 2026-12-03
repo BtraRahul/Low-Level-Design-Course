@@ -1,33 +1,40 @@
 # LLD Notes — the website
 
-A lightweight site that turns this course repo into a browsable notes website.
-**No storage cost:** the notes, UML diagrams and C++/Java code are served
-straight from this GitHub repo (via GitHub Pages) — nothing is copied or
-re-hosted. The site is just an `index.html` + a small JSON index.
+A lightweight site that turns this course repo into a browsable notes website,
+hosted on **Vercel**, with **no storage cost**: Vercel only stores the tiny site
+(`index.html` + `assets/`, about 100 KB). Every note, UML diagram, PDF and code
+file stays in this GitHub repo and is loaded through the free
+[jsDelivr](https://www.jsdelivr.com/) CDN, pinned to the deployed commit.
 
-## What's here
+## How it works
+
+```
+push to GitHub ──► Vercel build: node scripts/build.mjs
+                     ├─ scans Lecture folders → assets/content.json
+                     └─ copies index.html + assets/ → dist/   (only this is deployed)
+
+browser ──► your-site.vercel.app            (page + index)
+        └─► cdn.jsdelivr.net/gh/<owner>/<repo>@<commit>/Lecture NN/...   (the notes)
+```
 
 | File | Purpose |
 |------|---------|
-| `index.html` | The page (loads at the site root). |
-| `assets/style.css`, `assets/app.js` | Styling and logic — sidebar, search, tabs, code highlighting, PDF/image viewers. |
-| `assets/content.json` | Auto-generated index of every lecture and file. **Do not edit by hand.** |
-| `scripts/generate-index.mjs` | Scans the `Lecture NN/` folders and (re)writes `assets/content.json`. |
-| `.github/workflows/pages.yml` | On every push to `main`: regenerates the index and deploys to GitHub Pages. |
+| `index.html` | The page. |
+| `assets/style.css`, `assets/app.js` | Styling, animations and logic: sidebar, search, tabs, directory tree, code highlighting, PDF/image viewers. |
+| `assets/content.json` | Generated index of every lecture and file. Don't edit it by hand. |
+| `scripts/generate-index.mjs` | Scans the `Lecture NN/` folders and rewrites `assets/content.json`. |
+| `scripts/build.mjs` | Vercel build: runs the generator, then copies the site into `dist/`. |
+| `vercel.json` | Tells Vercel to run the build and deploy only `dist/`. |
 
-## Deploy (one-time setup)
+## Adding a new lecture
 
-1. Push this repo to **your own** GitHub account:
-   ```bash
-   git remote set-url origin https://github.com/<your-username>/Low-Level-Design-Course.git
-   git add -A && git commit -m "Add notes website" && git push -u origin main
-   ```
-2. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. The `Deploy LLD Notes site` workflow runs automatically. When it finishes,
-   your site is live at `https://<your-username>.github.io/Low-Level-Design-Course/`.
+Drop a `Lecture NN/` folder in, with the usual `Notes.pdf` / UML images /
+`C++ Code/` / `Java Code/` layout, and push to `main`. Vercel rebuilds the index
+and the lecture appears; no other step. Nested project folders show up as a
+directory tree in the code tabs.
 
-That's it. Every later push rebuilds the index and redeploys — new lectures
-appear on the site with no manual step.
+Lecture titles are derived from the code file names (see `deriveTitle()` in the
+generator).
 
 ## Working on it locally
 
@@ -35,12 +42,14 @@ appear on the site with no manual step.
 node scripts/generate-index.mjs      # refresh the index after adding files
 python3 -m http.server 8099          # then open http://localhost:8099
 ```
-(A server is required — the page uses `fetch`, which won't work over `file://`.)
 
-## Adding a new lecture
+On localhost the site loads files from disk instead of the CDN, so unpushed
+changes show up too. A server is required, because the page uses `fetch`,
+which won't work over `file://`.
 
-Just drop a `Lecture NN/` folder in with the usual `Notes.pdf` / UML images /
-`C++ Code/` / `Java Code/` layout and push. The workflow re-scans and the
-lecture shows up automatically. Lecture titles are derived from the code file
-names; to override one, edit the `title` field in `assets/content.json` after
-generating (or adjust `deriveTitle()` in the script).
+## Limits worth knowing
+
+- jsDelivr serves GitHub repos up to about 50 MB and files up to 20 MB. This repo
+  is about 37 MB. If it outgrows that, switch `fileUrl()` in `assets/app.js` to
+  `raw.githubusercontent.com`.
+- The repo must stay **public**, since the CDN can only read public repos.

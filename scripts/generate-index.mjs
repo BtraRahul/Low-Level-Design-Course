@@ -83,17 +83,36 @@ function classify(prefix, rel) {
   if (JAVA_EXT.has(ext)) return { bucket: "java", entry: { ...entry, lang: "java" } };
   if (NOTE_DOC.has(ext)) return { bucket: "notes", entry: { ...entry, type: "pdf" } };
   if (NOTE_IMG.has(ext)) return { bucket: "notes", entry: { ...entry, type: "image" } };
-  if (TEXT_EXT.has(ext)) return { bucket: "cpp", entry: { ...entry, lang: "plaintext" } };
+  if (TEXT_EXT.has(ext)) {
+    const bucket = /^java/i.test(toPosix(rel)) ? "java" : "cpp";
+    return { bucket, entry: { ...entry, lang: "plaintext" } };
+  }
   return null;
 }
 
-function repoInfo() {
+function git(cmd) {
   try {
-    const url = execSync("git remote get-url origin", { cwd: ROOT }).toString().trim();
-    const m = url.match(/github\.com[:/]([^/]+)\/([^/.]+)(?:\.git)?/i);
-    if (m) return { owner: m[1], repo: m[2], url: `https://github.com/${m[1]}/${m[2]}` };
-  } catch {}
-  return { owner: "", repo: "", url: "" };
+    return execSync(`git ${cmd}`, { cwd: ROOT, stdio: ["ignore", "pipe", "ignore"] }).toString().trim();
+  } catch {
+    return "";
+  }
+}
+
+/**
+ * Where the site loads files from. On Vercel the build env names the exact
+ * repo + commit; locally we read the git remote and HEAD.
+ */
+function repoInfo() {
+  const env = process.env;
+  let owner = env.VERCEL_GIT_REPO_OWNER || "";
+  let repo = env.VERCEL_GIT_REPO_SLUG || "";
+  if (!owner || !repo) {
+    const m = git("remote get-url origin").match(/github\.com[:/]([^/]+)\/([^/]+?)(?:\.git)?$/i);
+    if (m) [owner, repo] = [m[1], m[2]];
+  }
+  const ref = env.VERCEL_GIT_COMMIT_SHA || git("rev-parse HEAD") || "main";
+  const url = owner && repo ? `https://github.com/${owner}/${repo}` : "";
+  return { owner, repo, ref, url };
 }
 
 async function main() {

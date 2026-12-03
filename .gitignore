@@ -11,5 +11,9 @@ Lecture*/Practice/DecoratorPattern
 # Editor / OS noise
 .DS_Store
 
+# Vercel build output / local link
+dist/
+.vercel/
+
 # Local preview server log
 *.server.log
