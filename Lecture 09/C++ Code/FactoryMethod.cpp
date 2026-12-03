@@ -93,7 +93,7 @@ public:
 int main() {
     string type = "basic";
 
-    BurgerFactory* myFactory = new SinghBurger();
+    BurgerFactory* myFactory = new KingBurger();
 
     Burger* burger = myFactory->createBurger(type);
 
