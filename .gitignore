@@ -1,0 +1,15 @@
+# Competitive Programming Helper temp files
+**/.cph/
+
+# Compiled C++ binaries (keep source, drop executables)
+Lecture*/**/a.out
+Lecture*/C++ Code/FactoryMethod
+Lecture*/C++ Code/singletonPractise
+Lecture*/Practice/Observer
+Lecture*/Practice/DecoratorPattern
+
+# Editor / OS noise
+.DS_Store
+
+# Local preview server log
+*.server.log

@@ -1,0 +1,1967 @@
+{
+  "generatedAt": "2026-12-03T13:30:28.500Z",
+  "repo": {
+    "owner": "adityatandon15",
+    "repo": "Low-Level-Design-Course",
+    "url": "https://github.com/adityatandon15/Low-Level-Design-Course"
+  },
+  "counts": {
+    "lectures": 40,
+    "cpp": 120,
+    "java": 117,
+    "notes": 52
+  },
+  "lectures": [
+    {
+      "id": "Lecture 01",
+      "num": 1,
+      "title": "Lecture 01",
+      "folder": "Lecture 01",
+      "notes": [
+        {
+          "name": "Notes.pdf",
+          "path": "Lecture 01/Notes.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [],
+      "java": []
+    },
+    {
+      "id": "Lecture 02",
+      "num": 2,
+      "title": "Lecture 02 — Abstraction · Encapsulation",
+      "folder": "Lecture 02",
+      "notes": [
+        {
+          "name": "Notes.pdf",
+          "path": "Lecture 02/Notes.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/Abstraction.cpp",
+          "path": "Lecture 02/C++ Code/Abstraction.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Encapsulation.cpp",
+          "path": "Lecture 02/C++ Code/Encapsulation.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/Abstraction.java",
+          "path": "Lecture 02/Java Code/Abstraction.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Encapsulation.java",
+          "path": "Lecture 02/Java Code/Encapsulation.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 03",
+      "num": 3,
+      "title": "Lecture 03 — Dynamic Polymorphism · Inheritance · Static And Dynamic Polymorphism",
+      "folder": "Lecture 03",
+      "notes": [
+        {
+          "name": "notes.pdf",
+          "path": "Lecture 03/notes.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/DynamicPolymorphism.cpp",
+          "path": "Lecture 03/C++ Code/DynamicPolymorphism.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Inheritance.cpp",
+          "path": "Lecture 03/C++ Code/Inheritance.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/StaticAndDynamicPolymorphism.cpp",
+          "path": "Lecture 03/C++ Code/StaticAndDynamicPolymorphism.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/StaticPolymorphism.cpp",
+          "path": "Lecture 03/C++ Code/StaticPolymorphism.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/DynamicPolymorphism.java",
+          "path": "Lecture 03/Java Code/DynamicPolymorphism.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Inheritance.java",
+          "path": "Lecture 03/Java Code/Inheritance.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/StaticAndDynamicPolymorphism.java",
+          "path": "Lecture 03/Java Code/StaticAndDynamicPolymorphism.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/StaticPolymorphism.java",
+          "path": "Lecture 03/Java Code/StaticPolymorphism.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 04",
+      "num": 4,
+      "title": "Lecture 04",
+      "folder": "Lecture 04",
+      "notes": [
+        {
+          "name": "notes.pdf",
+          "path": "Lecture 04/notes.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [],
+      "java": []
+    },
+    {
+      "id": "Lecture 05",
+      "num": 5,
+      "title": "Lecture 05 — LSP Followed Wrongly · LSP Followed · LSP Violated",
+      "folder": "Lecture 05",
+      "notes": [],
+      "cpp": [
+        {
+          "name": "C++ Code/LSP/LSP_followed_wrongly.cpp",
+          "path": "Lecture 05/C++ Code/LSP/LSP_followed_wrongly.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/LSP/LSP_followed.cpp",
+          "path": "Lecture 05/C++ Code/LSP/LSP_followed.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/LSP/LSP_Violated.cpp",
+          "path": "Lecture 05/C++ Code/LSP/LSP_Violated.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/OCP/OCP_followed.cpp",
+          "path": "Lecture 05/C++ Code/OCP/OCP_followed.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/OCP/OCP_violated.cpp",
+          "path": "Lecture 05/C++ Code/OCP/OCP_violated.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/SRP/SRP_followed.cpp",
+          "path": "Lecture 05/C++ Code/SRP/SRP_followed.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/SRP/SRP_violated.cpp",
+          "path": "Lecture 05/C++ Code/SRP/SRP_violated.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/LSP/LSPFollowed.java",
+          "path": "Lecture 05/Java Code/LSP/LSPFollowed.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/LSP/LSPFollowedWrongly.java",
+          "path": "Lecture 05/Java Code/LSP/LSPFollowedWrongly.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/LSP/LSPViolated.java",
+          "path": "Lecture 05/Java Code/LSP/LSPViolated.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/OCP/OCPFollowed.java",
+          "path": "Lecture 05/Java Code/OCP/OCPFollowed.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/OCP/OCPViolated.java",
+          "path": "Lecture 05/Java Code/OCP/OCPViolated.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/SRP/SRPFollowed.java",
+          "path": "Lecture 05/Java Code/SRP/SRPFollowed.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/SRP/SRPViolated.java",
+          "path": "Lecture 05/Java Code/SRP/SRPViolated.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 06",
+      "num": 6,
+      "title": "Lecture 06 — DIP Followed · DIP Violated · ISP Followed",
+      "folder": "Lecture 06",
+      "notes": [
+        {
+          "name": "notes.pdf",
+          "path": "Lecture 06/notes.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/DIP/DIP_followed.cpp",
+          "path": "Lecture 06/C++ Code/DIP/DIP_followed.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/DIP/DIP_violated.cpp",
+          "path": "Lecture 06/C++ Code/DIP/DIP_violated.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/ISP/ISP_followed.cpp",
+          "path": "Lecture 06/C++ Code/ISP/ISP_followed.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/ISP/ISP_violated.cpp",
+          "path": "Lecture 06/C++ Code/ISP/ISP_violated.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/LSP-Rules/MethodRules/PostConditions.cpp",
+          "path": "Lecture 06/C++ Code/LSP-Rules/MethodRules/PostConditions.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/LSP-Rules/MethodRules/PreConditions.cpp",
+          "path": "Lecture 06/C++ Code/LSP-Rules/MethodRules/PreConditions.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/LSP-Rules/PropertiesRules/ClassInvariants.cpp",
+          "path": "Lecture 06/C++ Code/LSP-Rules/PropertiesRules/ClassInvariants.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/LSP-Rules/PropertiesRules/HistoryConstraint.cpp",
+          "path": "Lecture 06/C++ Code/LSP-Rules/PropertiesRules/HistoryConstraint.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/LSP-Rules/SingatureRules/ExceptionRule.cpp",
+          "path": "Lecture 06/C++ Code/LSP-Rules/SingatureRules/ExceptionRule.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/LSP-Rules/SingatureRules/MethodArgumentRule.cpp",
+          "path": "Lecture 06/C++ Code/LSP-Rules/SingatureRules/MethodArgumentRule.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/LSP-Rules/SingatureRules/ReturnTypeRule.cpp",
+          "path": "Lecture 06/C++ Code/LSP-Rules/SingatureRules/ReturnTypeRule.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/DIP/DIPFollowed.java",
+          "path": "Lecture 06/Java Code/DIP/DIPFollowed.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/DIP/DIPViolated.java",
+          "path": "Lecture 06/Java Code/DIP/DIPViolated.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/ISP/ISPFollowed.java",
+          "path": "Lecture 06/Java Code/ISP/ISPFollowed.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/ISP/ISPViolated.java",
+          "path": "Lecture 06/Java Code/ISP/ISPViolated.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/LSP-Rules/MethodRules/PostConditions.java",
+          "path": "Lecture 06/Java Code/LSP-Rules/MethodRules/PostConditions.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/LSP-Rules/MethodRules/PreConditions.java",
+          "path": "Lecture 06/Java Code/LSP-Rules/MethodRules/PreConditions.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/LSP-Rules/PropertiesRules/ClassInvariants.java",
+          "path": "Lecture 06/Java Code/LSP-Rules/PropertiesRules/ClassInvariants.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/LSP-Rules/PropertiesRules/HistoryConstraint.java",
+          "path": "Lecture 06/Java Code/LSP-Rules/PropertiesRules/HistoryConstraint.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/LSP-Rules/SingatureRules/ExceptionRule.java",
+          "path": "Lecture 06/Java Code/LSP-Rules/SingatureRules/ExceptionRule.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/LSP-Rules/SingatureRules/MethodArgumentRule.java",
+          "path": "Lecture 06/Java Code/LSP-Rules/SingatureRules/MethodArgumentRule.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/LSP-Rules/SingatureRules/ReturnTypeRule.java",
+          "path": "Lecture 06/Java Code/LSP-Rules/SingatureRules/ReturnTypeRule.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 07",
+      "num": 7,
+      "title": "Lecture 07 — Document Editor · Document Editor Client",
+      "folder": "Lecture 07",
+      "notes": [
+        {
+          "name": "standardUml.png",
+          "path": "Lecture 07/standardUml.png",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/BadDesign/DocumentEditor.cpp",
+          "path": "Lecture 07/C++ Code/BadDesign/DocumentEditor.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/GoodDesign/DocumentEditor.cpp",
+          "path": "Lecture 07/C++ Code/GoodDesign/DocumentEditor.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/Bad Design/DocumentEditorClient.java",
+          "path": "Lecture 07/Java Code/Bad Design/DocumentEditorClient.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Good Design/DocumentEditorClient.java",
+          "path": "Lecture 07/Java Code/Good Design/DocumentEditorClient.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 08",
+      "num": 8,
+      "title": "Lecture 08 — Strategy Design Pattern",
+      "folder": "Lecture 08",
+      "notes": [
+        {
+          "name": "Standard UML.png",
+          "path": "Lecture 08/Standard UML.png",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/StrategyDesignPattern.cpp",
+          "path": "Lecture 08/C++ Code/StrategyDesignPattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/StrategyDesignPattern.java",
+          "path": "Lecture 08/Java Code/StrategyDesignPattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 09",
+      "num": 9,
+      "title": "Lecture 09 — Abstract Factory · Factory Method · Simple Factory",
+      "folder": "Lecture 09",
+      "notes": [],
+      "cpp": [
+        {
+          "name": "C++ Code/AbstractFactory.cpp",
+          "path": "Lecture 09/C++ Code/AbstractFactory.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/FactoryMethod.cpp",
+          "path": "Lecture 09/C++ Code/FactoryMethod.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/SimpleFactory.cpp",
+          "path": "Lecture 09/C++ Code/SimpleFactory.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/AbstractFactory.java",
+          "path": "Lecture 09/Java Code/AbstractFactory.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/FactoryMethod.java",
+          "path": "Lecture 09/Java Code/FactoryMethod.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/SimpleFactory.java",
+          "path": "Lecture 09/Java Code/SimpleFactory.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 10",
+      "num": 10,
+      "title": "Lecture 10 — No Singleton · Simple Singleton · Singleton Practise",
+      "folder": "Lecture 10",
+      "notes": [],
+      "cpp": [
+        {
+          "name": "C++ Code/NoSingleton.cpp",
+          "path": "Lecture 10/C++ Code/NoSingleton.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/SimpleSingleton.cpp",
+          "path": "Lecture 10/C++ Code/SimpleSingleton.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/singletonPractise.cpp",
+          "path": "Lecture 10/C++ Code/singletonPractise.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/ThreadSafeDoubleLockingSingleton.cpp",
+          "path": "Lecture 10/C++ Code/ThreadSafeDoubleLockingSingleton.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/ThreadSafeEagerSingleton.cpp",
+          "path": "Lecture 10/C++ Code/ThreadSafeEagerSingleton.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/ThreadSafeLockingSingleton.cpp",
+          "path": "Lecture 10/C++ Code/ThreadSafeLockingSingleton.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/NoSingleton.java",
+          "path": "Lecture 10/Java Code/NoSingleton.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/SimpleSingleton.java",
+          "path": "Lecture 10/Java Code/SimpleSingleton.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/ThreadSafeDoubleLockingSingleton.java",
+          "path": "Lecture 10/Java Code/ThreadSafeDoubleLockingSingleton.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/ThreadSafeEagerSingleton.java",
+          "path": "Lecture 10/Java Code/ThreadSafeEagerSingleton.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/ThreadSafeLockingSingleton.java",
+          "path": "Lecture 10/Java Code/ThreadSafeLockingSingleton.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 11",
+      "num": 11,
+      "title": "Lecture 11 — Now Order Factory · Order Factory · Scheduled Order Factory",
+      "folder": "Lecture 11",
+      "notes": [
+        {
+          "name": "UML.png",
+          "path": "Lecture 11/UML.png",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/Tomato/factories/NowOrderFactory.h",
+          "path": "Lecture 11/C++ Code/Tomato/factories/NowOrderFactory.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/factories/OrderFactory.h",
+          "path": "Lecture 11/C++ Code/Tomato/factories/OrderFactory.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/factories/ScheduledOrderFactory.h",
+          "path": "Lecture 11/C++ Code/Tomato/factories/ScheduledOrderFactory.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/folderStructure.txt",
+          "path": "Lecture 11/C++ Code/Tomato/folderStructure.txt",
+          "lang": "plaintext"
+        },
+        {
+          "name": "C++ Code/Tomato/main.cpp",
+          "path": "Lecture 11/C++ Code/Tomato/main.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/managers/OrderManager.h",
+          "path": "Lecture 11/C++ Code/Tomato/managers/OrderManager.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/managers/RestaurantManager.h",
+          "path": "Lecture 11/C++ Code/Tomato/managers/RestaurantManager.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/models/Cart.h",
+          "path": "Lecture 11/C++ Code/Tomato/models/Cart.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/models/DeliveryOrder.h",
+          "path": "Lecture 11/C++ Code/Tomato/models/DeliveryOrder.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/models/MenuItem.h",
+          "path": "Lecture 11/C++ Code/Tomato/models/MenuItem.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/models/Order.h",
+          "path": "Lecture 11/C++ Code/Tomato/models/Order.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/models/PickupOrder.h",
+          "path": "Lecture 11/C++ Code/Tomato/models/PickupOrder.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/models/Restaurant.h",
+          "path": "Lecture 11/C++ Code/Tomato/models/Restaurant.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/models/User.h",
+          "path": "Lecture 11/C++ Code/Tomato/models/User.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/services/NotificationService.h",
+          "path": "Lecture 11/C++ Code/Tomato/services/NotificationService.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/strategies/CreditCartPaymentStrategy.h",
+          "path": "Lecture 11/C++ Code/Tomato/strategies/CreditCartPaymentStrategy.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/strategies/PaymentStrategy.h",
+          "path": "Lecture 11/C++ Code/Tomato/strategies/PaymentStrategy.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/strategies/UpiPaymentStrategy.h",
+          "path": "Lecture 11/C++ Code/Tomato/strategies/UpiPaymentStrategy.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/TomatoApp.h",
+          "path": "Lecture 11/C++ Code/Tomato/TomatoApp.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/Tomato/utils/TimeUtils.h",
+          "path": "Lecture 11/C++ Code/Tomato/utils/TimeUtils.h",
+          "lang": "cpp"
+        },
+        {
+          "name": "Java Code/Tomato/folderStructure.txt",
+          "path": "Lecture 11/Java Code/Tomato/folderStructure.txt",
+          "lang": "plaintext"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/Tomato/factories/NowOrderFactory.java",
+          "path": "Lecture 11/Java Code/Tomato/factories/NowOrderFactory.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/factories/OrderFactory.java",
+          "path": "Lecture 11/Java Code/Tomato/factories/OrderFactory.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/factories/ScheduledOrderFactory.java",
+          "path": "Lecture 11/Java Code/Tomato/factories/ScheduledOrderFactory.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/Main.java",
+          "path": "Lecture 11/Java Code/Tomato/Main.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/managers/OrderManager.java",
+          "path": "Lecture 11/Java Code/Tomato/managers/OrderManager.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/managers/RestaurantManager.java",
+          "path": "Lecture 11/Java Code/Tomato/managers/RestaurantManager.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/models/Cart.java",
+          "path": "Lecture 11/Java Code/Tomato/models/Cart.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/models/DeliveryOrder.java",
+          "path": "Lecture 11/Java Code/Tomato/models/DeliveryOrder.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/models/MenuItem.java",
+          "path": "Lecture 11/Java Code/Tomato/models/MenuItem.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/models/Order.java",
+          "path": "Lecture 11/Java Code/Tomato/models/Order.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/models/PickupOrder.java",
+          "path": "Lecture 11/Java Code/Tomato/models/PickupOrder.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/models/Restaurant.java",
+          "path": "Lecture 11/Java Code/Tomato/models/Restaurant.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/models/User.java",
+          "path": "Lecture 11/Java Code/Tomato/models/User.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/services/NotificationService.java",
+          "path": "Lecture 11/Java Code/Tomato/services/NotificationService.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/strategies/CreditCardPaymentStrategy.java",
+          "path": "Lecture 11/Java Code/Tomato/strategies/CreditCardPaymentStrategy.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/strategies/PaymentStrategy.java",
+          "path": "Lecture 11/Java Code/Tomato/strategies/PaymentStrategy.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/strategies/UpiPaymentStrategy.java",
+          "path": "Lecture 11/Java Code/Tomato/strategies/UpiPaymentStrategy.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/TomatoApp.java",
+          "path": "Lecture 11/Java Code/Tomato/TomatoApp.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/Tomato/utils/TimeUtils.java",
+          "path": "Lecture 11/Java Code/Tomato/utils/TimeUtils.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 12",
+      "num": 12,
+      "title": "Lecture 12 — Observer Design Pattern · Observer",
+      "folder": "Lecture 12",
+      "notes": [
+        {
+          "name": "Standard UML.jpg",
+          "path": "Lecture 12/Standard UML.jpg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/ObserverDesignPattern.cpp",
+          "path": "Lecture 12/C++ Code/ObserverDesignPattern.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "Practice/Observer.cpp",
+          "path": "Lecture 12/Practice/Observer.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/ObserverDesignPattern.java",
+          "path": "Lecture 12/Java Code/ObserverDesignPattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 13",
+      "num": 13,
+      "title": "Lecture 13 — Decorator Pattern",
+      "folder": "Lecture 13",
+      "notes": [
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 13/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/DecoratorPattern.cpp",
+          "path": "Lecture 13/C++ Code/DecoratorPattern.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "Practice/DecoratorPattern.cpp",
+          "path": "Lecture 13/Practice/DecoratorPattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/DecoratorPattern.java",
+          "path": "Lecture 13/Java Code/DecoratorPattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 14",
+      "num": 14,
+      "title": "Lecture 14 — Notification System · Notification System Updated",
+      "folder": "Lecture 14",
+      "notes": [
+        {
+          "name": "UML.jpeg",
+          "path": "Lecture 14/UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/NotificationSystem.cpp",
+          "path": "Lecture 14/C++ Code/NotificationSystem.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/NotificationSystemUpdated.cpp",
+          "path": "Lecture 14/C++ Code/NotificationSystemUpdated.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/NotificationSystem.java",
+          "path": "Lecture 14/Java Code/NotificationSystem.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/NotificationSystemUpdated.java",
+          "path": "Lecture 14/Java Code/NotificationSystemUpdated.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 15",
+      "num": 15,
+      "title": "Lecture 15 — Command Pattern",
+      "folder": "Lecture 15",
+      "notes": [
+        {
+          "name": "Example UML.jpg",
+          "path": "Lecture 15/Example UML.jpg",
+          "type": "image"
+        },
+        {
+          "name": "Standard UML.jpg",
+          "path": "Lecture 15/Standard UML.jpg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/CommandPattern.cpp",
+          "path": "Lecture 15/C++ Code/CommandPattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/CommandPattern.java",
+          "path": "Lecture 15/Java Code/CommandPattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 16",
+      "num": 16,
+      "title": "Lecture 16 — Adpater Pattern · Adapter Pattern",
+      "folder": "Lecture 16",
+      "notes": [
+        {
+          "name": "Example UML.jpeg",
+          "path": "Lecture 16/Example UML.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 16/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/AdpaterPattern.cpp",
+          "path": "Lecture 16/C++ Code/AdpaterPattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/AdapterPattern.java",
+          "path": "Lecture 16/Java Code/AdapterPattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 17",
+      "num": 17,
+      "title": "Lecture 17 — Facade Pattern",
+      "folder": "Lecture 17",
+      "notes": [
+        {
+          "name": "Example UML.jpeg",
+          "path": "Lecture 17/Example UML.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 17/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/FacadePattern.cpp",
+          "path": "Lecture 17/C++ Code/FacadePattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/FacadePattern.java",
+          "path": "Lecture 17/Java Code/FacadePattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 18",
+      "num": 18,
+      "title": "Lecture 18 — Audio Engine · Bluetooth Speaker Adapter · Headphones Adapter",
+      "folder": "Lecture 18",
+      "notes": [
+        {
+          "name": "UML.pdf",
+          "path": "Lecture 18/UML.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/core/AudioEngine.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/core/AudioEngine.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/device/BluetoothSpeakerAdapter.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/device/BluetoothSpeakerAdapter.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/device/HeadphonesAdapter.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/device/HeadphonesAdapter.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/device/IAudioOutputDevice.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/device/IAudioOutputDevice.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/device/WiredSpeakerAdapter.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/device/WiredSpeakerAdapter.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/enums/DeviceType.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/enums/DeviceType.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/enums/PlayStrategyType.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/enums/PlayStrategyType.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/external/BluetoothSpeakerAPI.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/external/BluetoothSpeakerAPI.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/external/HeadphonesAPI.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/external/HeadphonesAPI.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/external/WiredSpeakerAPI.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/external/WiredSpeakerAPI.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/factories/DeviceFactory.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/factories/DeviceFactory.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/folderstructure.txt",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/folderstructure.txt",
+          "lang": "plaintext"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/main.cpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/main.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/managers/DeviceManager.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/managers/DeviceManager.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/managers/PlaylistManager.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/managers/PlaylistManager.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/managers/StrategyManager.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/managers/StrategyManager.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/models/Playlist.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/models/Playlist.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/models/Song.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/models/Song.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/MusicPlayerApplication.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/MusicPlayerApplication.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/MusicPlayerFacade.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/MusicPlayerFacade.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/strategies/CustomQueueStrategy.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/strategies/CustomQueueStrategy.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/strategies/PlayStrategy.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/strategies/PlayStrategy.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/strategies/RandomPlayStrategy.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/strategies/RandomPlayStrategy.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/MusicPlayerSystem/MusicPlayerApplication/strategies/SequentialPlayStrategy.hpp",
+          "path": "Lecture 18/C++ Code/MusicPlayerSystem/MusicPlayerApplication/strategies/SequentialPlayStrategy.hpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/folderStructure.txt",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/folderStructure.txt",
+          "lang": "plaintext"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/core/AudioEngine.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/core/AudioEngine.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/device/BluetoothSpeakerAdapter.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/device/BluetoothSpeakerAdapter.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/device/HeadphonesAdapter.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/device/HeadphonesAdapter.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/device/IAudioOutputDevice.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/device/IAudioOutputDevice.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/device/WiredSpeakerAdapter.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/device/WiredSpeakerAdapter.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/enums/DeviceType.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/enums/DeviceType.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/enums/PlayStrategyType.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/enums/PlayStrategyType.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/external/BluetoothSpeakerAPI.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/external/BluetoothSpeakerAPI.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/external/HeadphonesAPI.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/external/HeadphonesAPI.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/external/WiredSpeakerAPI.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/external/WiredSpeakerAPI.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/factories/DeviceFactory.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/factories/DeviceFactory.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/Main.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/Main.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/managers/DeviceManager.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/managers/DeviceManager.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/managers/PlaylistManager.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/managers/PlaylistManager.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/managers/StrategyManager.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/managers/StrategyManager.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/models/Playlist.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/models/Playlist.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/models/Song.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/models/Song.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/MusicPlayerApplication.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/MusicPlayerApplication.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/MusicPlayerFacade.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/MusicPlayerFacade.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/strategies/CustomQueueStrategy.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/strategies/CustomQueueStrategy.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/strategies/PlayStrategy.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/strategies/PlayStrategy.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/strategies/RandomPlayStrategy.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/strategies/RandomPlayStrategy.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/MusicPlayerSystem/MusicPlayerApplication/strategies/SequentialPlayStrategy.java",
+          "path": "Lecture 18/Java Code/MusicPlayerSystem/MusicPlayerApplication/strategies/SequentialPlayStrategy.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 19",
+      "num": 19,
+      "title": "Lecture 19 — Composite Pattern",
+      "folder": "Lecture 19",
+      "notes": [
+        {
+          "name": "Example UML.jpeg",
+          "path": "Lecture 19/Example UML.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 19/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/CompositePattern.cpp",
+          "path": "Lecture 19/C++ Code/CompositePattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/CompositePattern.java",
+          "path": "Lecture 19/Java Code/CompositePattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 20",
+      "num": 20,
+      "title": "Lecture 20 — Template Method Pattern",
+      "folder": "Lecture 20",
+      "notes": [
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 20/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/TemplateMethodPattern.cpp",
+          "path": "Lecture 20/C++ Code/TemplateMethodPattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/TemplateMethodPattern.java",
+          "path": "Lecture 20/Java Code/TemplateMethodPattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 21",
+      "num": 21,
+      "title": "Lecture 21 — Protection Proxy · Remote Proxy · Virtual Proxy",
+      "folder": "Lecture 21",
+      "notes": [
+        {
+          "name": "Proxy Notes.pdf",
+          "path": "Lecture 21/Proxy Notes.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/ProtectionProxy.cpp",
+          "path": "Lecture 21/C++ Code/ProtectionProxy.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/RemoteProxy.cpp",
+          "path": "Lecture 21/C++ Code/RemoteProxy.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/VirtualProxy.cpp",
+          "path": "Lecture 21/C++ Code/VirtualProxy.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/ProtectionProxy.java",
+          "path": "Lecture 21/Java Code/ProtectionProxy.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/RemoteProxy.java",
+          "path": "Lecture 21/Java Code/RemoteProxy.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/VirtualProxy.java",
+          "path": "Lecture 21/Java Code/VirtualProxy.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 22",
+      "num": 22,
+      "title": "Lecture 22 — COR",
+      "folder": "Lecture 22",
+      "notes": [
+        {
+          "name": "Stanbdard UML.jpeg",
+          "path": "Lecture 22/Stanbdard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/COR.cpp",
+          "path": "Lecture 22/C++ Code/COR.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/COR.java",
+          "path": "Lecture 22/Java Code/COR.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 23",
+      "num": 23,
+      "title": "Lecture 23 — Payment Gateway Application",
+      "folder": "Lecture 23",
+      "notes": [
+        {
+          "name": "Notes/Requirements.jpeg",
+          "path": "Lecture 23/Notes/Requirements.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Notes/UML.jpeg",
+          "path": "Lecture 23/Notes/UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/PaymentGatewayApplication.cpp",
+          "path": "Lecture 23/C++ Code/PaymentGatewayApplication.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/PaymentGatewayApplication.java",
+          "path": "Lecture 23/Java Code/PaymentGatewayApplication.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 24",
+      "num": 24,
+      "title": "Lecture 24 — Discount Coupon",
+      "folder": "Lecture 24",
+      "notes": [
+        {
+          "name": "Notes/Requirements.jpeg",
+          "path": "Lecture 24/Notes/Requirements.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Notes/UML.jpeg",
+          "path": "Lecture 24/Notes/UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/DiscountCoupon.cpp",
+          "path": "Lecture 24/C++ Code/DiscountCoupon.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/DiscountCoupon.java",
+          "path": "Lecture 24/Java Code/DiscountCoupon.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 25",
+      "num": 25,
+      "title": "Lecture 25 — Bridge Pattern",
+      "folder": "Lecture 25",
+      "notes": [
+        {
+          "name": "Notes/Example UML.jpeg",
+          "path": "Lecture 25/Notes/Example UML.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Notes/Standard UML.jpeg",
+          "path": "Lecture 25/Notes/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/BridgePattern.cpp",
+          "path": "Lecture 25/C++ Code/BridgePattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/BridgePattern.java",
+          "path": "Lecture 25/Java Code/BridgePattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 26",
+      "num": 26,
+      "title": "Lecture 26 — Zepto Clone",
+      "folder": "Lecture 26",
+      "notes": [
+        {
+          "name": "UML.jpeg",
+          "path": "Lecture 26/UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/ZeptoClone.cpp",
+          "path": "Lecture 26/C++ Code/ZeptoClone.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/ZeptoClone.java",
+          "path": "Lecture 26/Java Code/ZeptoClone.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 27",
+      "num": 27,
+      "title": "Lecture 27 — Tinder Clone",
+      "folder": "Lecture 27",
+      "notes": [
+        {
+          "name": "UML.jpeg",
+          "path": "Lecture 27/UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/TinderClone.cpp",
+          "path": "Lecture 27/C++ Code/TinderClone.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/TinderClone.java",
+          "path": "Lecture 27/Java Code/TinderClone.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 28",
+      "num": 28,
+      "title": "Lecture 28 — Builder Pattern · Builder With Director · Step Builder",
+      "folder": "Lecture 28",
+      "notes": [
+        {
+          "name": "Notes/Conclusions.jpeg",
+          "path": "Lecture 28/Notes/Conclusions.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Notes/Standard UML1.jpeg",
+          "path": "Lecture 28/Notes/Standard UML1.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Notes/Standard UML2.jpeg",
+          "path": "Lecture 28/Notes/Standard UML2.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/BuilderPattern.cpp",
+          "path": "Lecture 28/C++ Code/BuilderPattern.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/BuilderWithDirector.cpp",
+          "path": "Lecture 28/C++ Code/BuilderWithDirector.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/StepBuilder.cpp",
+          "path": "Lecture 28/C++ Code/StepBuilder.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/WithoutBuilder.cpp",
+          "path": "Lecture 28/C++ Code/WithoutBuilder.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/builderWithDirector/HttpRequest.java",
+          "path": "Lecture 28/Java Code/builderWithDirector/HttpRequest.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/builderWithDirector/HttpRequestDirector.java",
+          "path": "Lecture 28/Java Code/builderWithDirector/HttpRequestDirector.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/builderWithDirector/Main.java",
+          "path": "Lecture 28/Java Code/builderWithDirector/Main.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/simpleBuilder/HttpRequest.java",
+          "path": "Lecture 28/Java Code/simpleBuilder/HttpRequest.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/simpleBuilder/Main.java",
+          "path": "Lecture 28/Java Code/simpleBuilder/Main.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/stepBuilder/HttpRequest.java",
+          "path": "Lecture 28/Java Code/stepBuilder/HttpRequest.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/stepBuilder/Main.java",
+          "path": "Lecture 28/Java Code/stepBuilder/Main.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/WithoutBuilder.java",
+          "path": "Lecture 28/Java Code/WithoutBuilder.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 29",
+      "num": 29,
+      "title": "Lecture 29 — Iterator Pattern",
+      "folder": "Lecture 29",
+      "notes": [
+        {
+          "name": "Example UML.jpeg",
+          "path": "Lecture 29/Example UML.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 29/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/IteratorPattern.cpp",
+          "path": "Lecture 29/C++ Code/IteratorPattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/IteratorPattern.java",
+          "path": "Lecture 29/Java Code/IteratorPattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 30",
+      "num": 30,
+      "title": "Lecture 30 — With Fly Weight · Without Fly Weight",
+      "folder": "Lecture 30",
+      "notes": [
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 30/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/WithFlyWeight.cpp",
+          "path": "Lecture 30/C++ Code/WithFlyWeight.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/WithoutFlyWeight.cpp",
+          "path": "Lecture 30/C++ Code/WithoutFlyWeight.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/WithFlyWeight.java",
+          "path": "Lecture 30/Java Code/WithFlyWeight.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/WithoutFlyWeight.java",
+          "path": "Lecture 30/Java Code/WithoutFlyWeight.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 31",
+      "num": 31,
+      "title": "Lecture 31 — Splitwise App",
+      "folder": "Lecture 31",
+      "notes": [
+        {
+          "name": "Requirements.jpeg",
+          "path": "Lecture 31/Requirements.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Simplify Transactions.jpeg",
+          "path": "Lecture 31/Simplify Transactions.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "UML.jpeg",
+          "path": "Lecture 31/UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/SplitwiseApp.cpp",
+          "path": "Lecture 31/C++ Code/SplitwiseApp.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/SplitwiseApp.java",
+          "path": "Lecture 31/Java Code/SplitwiseApp.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 32",
+      "num": 32,
+      "title": "Lecture 32 — State Pattern · Vending Machine Main",
+      "folder": "Lecture 32",
+      "notes": [
+        {
+          "name": "Example UML.jpeg",
+          "path": "Lecture 32/Example UML.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 32/Standard UML.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "StateMachineDiagram.jpeg",
+          "path": "Lecture 32/StateMachineDiagram.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/StatePattern.cpp",
+          "path": "Lecture 32/C++ Code/StatePattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/VendingMachineMain.java",
+          "path": "Lecture 32/Java Code/VendingMachineMain.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 33",
+      "num": 33,
+      "title": "Lecture 33 — Tic Tac Toe · Tic Tac Toe Main",
+      "folder": "Lecture 33",
+      "notes": [
+        {
+          "name": "UML.jpeg",
+          "path": "Lecture 33/UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/TicTacToe.cpp",
+          "path": "Lecture 33/C++ Code/TicTacToe.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/TicTacToeMain.java",
+          "path": "Lecture 33/Java Code/TicTacToeMain.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 34",
+      "num": 34,
+      "title": "Lecture 34 — Snake And Ladder",
+      "folder": "Lecture 34",
+      "notes": [
+        {
+          "name": "UML.jpeg",
+          "path": "Lecture 34/UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/SnakeAndLadder.cpp",
+          "path": "Lecture 34/C++ Code/SnakeAndLadder.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/SnakeAndLadder.java",
+          "path": "Lecture 34/Java Code/SnakeAndLadder.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 35",
+      "num": 35,
+      "title": "Lecture 35 — Mediator Pattern · Without Mediator",
+      "folder": "Lecture 35",
+      "notes": [
+        {
+          "name": "Standard UML.jpg",
+          "path": "Lecture 35/Standard UML.jpg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/MediatorPattern.cpp",
+          "path": "Lecture 35/C++ Code/MediatorPattern.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/WithoutMediator.cpp",
+          "path": "Lecture 35/C++ Code/WithoutMediator.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/MediatorPattern.java",
+          "path": "Lecture 35/Java Code/MediatorPattern.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/WithoutMediator.java",
+          "path": "Lecture 35/Java Code/WithoutMediator.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 36",
+      "num": 36,
+      "title": "Lecture 36 — Prototype Pattern · Without Prototype",
+      "folder": "Lecture 36",
+      "notes": [
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 36/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/PrototypePattern.cpp",
+          "path": "Lecture 36/C++ Code/PrototypePattern.cpp",
+          "lang": "cpp"
+        },
+        {
+          "name": "C++ Code/WithoutPrototype.cpp",
+          "path": "Lecture 36/C++ Code/WithoutPrototype.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/PrototypePattern.java",
+          "path": "Lecture 36/Java Code/PrototypePattern.java",
+          "lang": "java"
+        },
+        {
+          "name": "Java Code/WithoutPrototype.java",
+          "path": "Lecture 36/Java Code/WithoutPrototype.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 37",
+      "num": 37,
+      "title": "Lecture 37 — Chess",
+      "folder": "Lecture 37",
+      "notes": [
+        {
+          "name": "UML.jpeg",
+          "path": "Lecture 37/UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/Chess.cpp",
+          "path": "Lecture 37/C++ Code/Chess.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/Chess.java",
+          "path": "Lecture 37/Java Code/Chess.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 38",
+      "num": 38,
+      "title": "Lecture 38 — Visitor Pattern",
+      "folder": "Lecture 38",
+      "notes": [
+        {
+          "name": "Example UML.jpeg",
+          "path": "Lecture 38/Example UML.jpeg",
+          "type": "image"
+        },
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 38/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/VisitorPattern.cpp",
+          "path": "Lecture 38/C++ Code/VisitorPattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/VisitorPattern.java",
+          "path": "Lecture 38/Java Code/VisitorPattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 39",
+      "num": 39,
+      "title": "Lecture 39 — Memento Pattern",
+      "folder": "Lecture 39",
+      "notes": [
+        {
+          "name": "Standard UML.jpeg",
+          "path": "Lecture 39/Standard UML.jpeg",
+          "type": "image"
+        }
+      ],
+      "cpp": [
+        {
+          "name": "C++ Code/MementoPattern.cpp",
+          "path": "Lecture 39/C++ Code/MementoPattern.cpp",
+          "lang": "cpp"
+        }
+      ],
+      "java": [
+        {
+          "name": "Java Code/MementoPattern.java",
+          "path": "Lecture 39/Java Code/MementoPattern.java",
+          "lang": "java"
+        }
+      ]
+    },
+    {
+      "id": "Lecture 40",
+      "num": 40,
+      "title": "Lecture 40",
+      "folder": "Lecture 40",
+      "notes": [
+        {
+          "name": "Notes.pdf",
+          "path": "Lecture 40/Notes.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [],
+      "java": []
+    }
+  ],
+  "extras": [
+    {
+      "id": "Hackathon 01",
+      "title": "Hackathon 01",
+      "folder": "Hackathon 01",
+      "notes": [
+        {
+          "name": "Problem Statement.pdf",
+          "path": "Hackathon 01/Problem Statement.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [],
+      "java": []
+    },
+    {
+      "id": "PracticeProblems",
+      "title": "Practice Problems",
+      "folder": "PracticeProblems",
+      "notes": [
+        {
+          "name": "PracticeProblem1.pdf",
+          "path": "PracticeProblems/PracticeProblem1.pdf",
+          "type": "pdf"
+        },
+        {
+          "name": "PracticeProblem2.pdf",
+          "path": "PracticeProblems/PracticeProblem2.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cpp": [],
+      "java": []
+    }
+  ]
+}

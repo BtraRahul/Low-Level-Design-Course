@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LLD Notes — Low Level Design Course</title>
+    <meta
+      name="description"
+      content="Notes, UML diagrams and C++/Java code for the Coder Army Low Level Design (LLD) course — served straight from GitHub."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📘%3C/text%3E%3C/svg%3E" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <button id="menuBtn" class="menu-btn" aria-label="Toggle lecture list">☰</button>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="brand">
+        <span class="brand-logo">📘</span>
+        <div>
+          <div class="brand-title">LLD Notes</div>
+          <div class="brand-sub">Low Level Design course</div>
+        </div>
+      </div>
+      <input id="search" class="search" type="search" placeholder="Search lectures…" autocomplete="off" />
+      <nav id="lectureList" class="lecture-list" aria-label="Lectures"></nav>
+      <div class="sidebar-foot">
+        <a id="repoLink" href="#" target="_blank" rel="noopener">Source on GitHub ↗</a>
+      </div>
+    </aside>
+
+    <div id="overlay" class="overlay"></div>
+
+    <main class="content">
+      <header class="topbar">
+        <div id="crumbs" class="crumbs"></div>
+        <button id="themeBtn" class="theme-btn" aria-label="Toggle theme" title="Toggle light / dark">◐</button>
+      </header>
+      <section id="view" class="view" aria-live="polite"></section>
+    </main>
+
+    <div id="lightbox" class="lightbox" hidden>
+      <img id="lightboxImg" alt="" />
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="assets/app.js" defer></script>
+  </body>
+</html>
