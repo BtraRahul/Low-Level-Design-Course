@@ -17,6 +17,9 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --fast: 0.18s;
   --mid: 0.3s;
+  --scroll-thumb: #2a3140;
+  --scroll-thumb-hover: #3a4458;
+  color-scheme: dark;
 }
 :root[data-theme="light"] {
   --bg: #f6f7f9;
@@ -32,10 +35,26 @@
   --hdr: #7a4fd6;
   --note: #1b9b73;
   --shadow: 0 8px 30px rgba(20, 30, 60, 0.12);
+  --scroll-thumb: #d3d8e0;
+  --scroll-thumb-hover: #b8c0cc;
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
+
+/* Quiet scrollbars: thin, themed thumb, invisible track. */
+* { scrollbar-width: thin; scrollbar-color: var(--scroll-thumb) transparent; }
+/* Safari / older WebKit (Chrome and Firefox use the two properties above). */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background-color: var(--scroll-thumb);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover { background-color: var(--scroll-thumb-hover); }
 html, body { height: 100%; }
 body {
   margin: 0;
@@ -366,7 +385,28 @@ body, .sidebar, .topbar, .search, .stat, .card, .file-bar, .tree, .code-viewer,
   background-size: 800px 100%;
   animation: shimmer 1.2s linear infinite;
 }
-.code-pre { animation: fadeIn 0.3s ease both; }
+.code-pre { animation: fadeIn 0.3s ease both; display: flex; align-items: flex-start; background: var(--bg-elev); }
+.code-pre, .code-pre code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+/* Line numbers: same font metrics as the code so rows line up; stays put on horizontal scroll. */
+.code-pre .ln {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  flex: 0 0 auto;
+  padding: 14px 12px 14px 14px;
+  font-size: 13px;
+  line-height: 1.55;
+  text-align: right;
+  white-space: pre;
+  color: var(--text-dim);
+  background: var(--bg-elev);
+  border-right: 1px solid var(--border);
+  user-select: none;
+  opacity: 0.7;
+}
+.code-pre code.hljs { flex: 1 0 auto; }
 
 /* ---------- Files ---------- */
 .file-block { margin-bottom: 22px; }

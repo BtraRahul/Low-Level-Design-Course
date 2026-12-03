@@ -12,7 +12,12 @@ const state = { data: null, activeId: null, codeCache: new Map(), activeTab: nul
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const el = (tag, props = {}, kids = []) => {
-  const n = Object.assign(document.createElement(tag), props);
+  const n = document.createElement(tag);
+  for (const [key, value] of Object.entries(props)) {
+    // data-*, aria-* and role must be real attributes (selectors and screen readers read those).
+    if (key.includes("-") || key === "role") n.setAttribute(key, value);
+    else n[key] = value;
+  }
   for (const k of [].concat(kids)) if (k != null) n.append(k);
   return n;
 };
@@ -48,13 +53,20 @@ function replay(node, cls) {
 }
 
 /* ---------------- theme + nav ---------------- */
+/** Set the site theme and the matching code-highlighting stylesheet. */
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const dark = $("#hljs-dark"), light = $("#hljs-light");
+  if (dark) dark.disabled = theme === "light";
+  if (light) light.disabled = theme !== "light";
+}
 function initTheme() {
   let saved;
   try { saved = localStorage.getItem("lld-theme"); } catch {}
-  if (saved) document.documentElement.dataset.theme = saved;
+  applyTheme(saved === "light" ? "light" : "dark");
   $("#themeBtn").addEventListener("click", () => {
     const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
-    document.documentElement.dataset.theme = next;
+    applyTheme(next);
     try { localStorage.setItem("lld-theme", next); } catch {}
   });
 }
@@ -403,7 +415,7 @@ function renderCodeBrowser(panel, items) {
       const code = el("code", { className: `hljs language-${LANG_HLJS[f.lang] || "plaintext"}` });
       code.textContent = text;
       try { window.hljs && window.hljs.highlightElement(code); } catch {}
-      const pre = el("pre", { className: "code-pre" }, code);
+      const pre = el("pre", { className: "code-pre" }, [lineNumbers(text), code]);
       skeleton.replaceWith(pre);
       wireCopy(bar, text);
     }).catch((e) => {
@@ -416,6 +428,16 @@ function renderCodeBrowser(panel, items) {
   panel.append(el("div", { className: "code-layout" }, [tree, viewer]));
   const first = firstFile(root);
   if (first) select(first, first.row, false);
+}
+
+/**
+ * Line-number gutter: a separate column beside the code, so highlighting is
+ * untouched and selecting/copying code never picks up the numbers.
+ */
+function lineNumbers(text) {
+  const count = text.replace(/\n$/, "").split("\n").length;
+  return el("span", { className: "ln", "aria-hidden": "true" },
+    Array.from({ length: count }, (_, i) => i + 1).join("\n"));
 }
 
 /* ---------------- shared file bar ---------------- */
