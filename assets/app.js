@@ -70,10 +70,42 @@ function initTheme() {
     try { localStorage.setItem("lld-theme", next); } catch {}
   });
 }
-function closeNav() { document.body.classList.remove("nav-open"); }
+function closeNav() { document.body.classList.remove("nav-open"); syncNavButton(); }
+
+/** Is the lecture list showing right now (desktop: not collapsed; phone: slid open)? */
+function sidebarVisible() {
+  const b = document.body.classList;
+  return MOBILE.matches ? b.contains("nav-open") : !b.contains("sidebar-collapsed");
+}
+function syncNavButton() {
+  const btn = $("#menuBtn");
+  const open = sidebarVisible();
+  btn.setAttribute("aria-expanded", open);
+  btn.setAttribute("aria-label", open ? "Hide lecture list" : "Show lecture list");
+  btn.title = open ? "Hide sidebar ( [ )" : "Show sidebar ( [ )";
+}
+/** Desktop: collapse/expand the sidebar (remembered). Phone: slide the menu in/out. */
+function toggleSidebar() {
+  if (MOBILE.matches) {
+    document.body.classList.toggle("nav-open");
+  } else {
+    const collapsed = document.body.classList.toggle("sidebar-collapsed");
+    try { localStorage.setItem("lld-sidebar", collapsed ? "collapsed" : "open"); } catch {}
+  }
+  syncNavButton();
+}
 function initNav() {
-  $("#menuBtn").addEventListener("click", () => document.body.classList.toggle("nav-open"));
+  let saved;
+  try { saved = localStorage.getItem("lld-sidebar"); } catch {}
+  if (saved === "collapsed") document.body.classList.add("sidebar-collapsed");
+  $("#menuBtn").addEventListener("click", toggleSidebar);
   $("#overlay").addEventListener("click", closeNav);
+  MOBILE.addEventListener("change", syncNavButton);
+  document.addEventListener("keydown", (e) => {
+    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable;
+    if (e.key === "[" && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) toggleSidebar();
+  });
+  syncNavButton();
 }
 
 /* ---------------- data load ---------------- */
@@ -154,6 +186,7 @@ function route() {
 }
 /** Swap the main view's content with an entrance animation. */
 function mountView(children) {
+  leaveFullscreen();
   const view = $("#view");
   state.activeTab = null;
   view.replaceChildren(...children);
@@ -406,6 +439,7 @@ function renderCodeBrowser(panel, items) {
       Array.from({ length: 9 }, (_, i) => el("span", { style: `width:${[62, 40, 78, 55, 30, 70, 48, 66, 36][i]}%` })));
     const bar = fileBar({ path: entry.rel, url, gh: githubUrl(f.path), pdf: false });
     viewer.replaceChildren(bar, skeleton);
+    wireFullscreen(bar, viewer);
     replay(viewer, "fade-in");
     if (userClick && MOBILE.matches)
       viewer.scrollIntoView({ behavior: REDUCED_MOTION ? "auto" : "smooth", block: "start" });
@@ -453,12 +487,68 @@ function fileBar({ path, url, gh, pdf }) {
     actions.append(el("a", { className: "btn-min", href: url, target: "_blank", rel: "noopener" }, "Open ↗"));
     actions.append(el("a", { className: "btn-min", href: gh, target: "_blank", rel: "noopener" }, "GitHub ↗"));
   } else {
+    actions.append(el("button", { className: "btn-min btn-fs", "data-fs": "1", type: "button" }));
     actions.append(el("button", { className: "btn-min", "data-copy": "1" }, "Copy"));
     actions.append(el("a", { className: "btn-min", href: url, target: "_blank", rel: "noopener" }, "Raw ↗"));
     actions.append(el("a", { className: "btn-min", href: gh, target: "_blank", rel: "noopener" }, "GitHub ↗"));
   }
   return el("div", { className: "file-bar" }, [crumbs, actions]);
 }
+/* ---------------- full-screen code ---------------- */
+const ICON_EXPAND = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ICON_SHRINK = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M6 2v4H2M10 2v4h4M6 14v-4H2M10 14v-4h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+/** True while this viewer is full screen (browser full screen or the in-window fallback). */
+function codeIsFull(viewer) {
+  return document.fullscreenElement === viewer || viewer.classList.contains("code-max");
+}
+function syncFullscreenButtons() {
+  for (const btn of document.querySelectorAll("[data-fs]")) {
+    const viewer = btn.closest(".code-viewer");
+    const full = !!viewer && codeIsFull(viewer);
+    btn.innerHTML = `${full ? ICON_SHRINK : ICON_EXPAND}<span>${full ? "Exit full screen" : "Full screen"}</span>`;
+    btn.setAttribute("aria-pressed", full);
+    btn.title = full ? "Exit full screen (Esc)" : "Show the code full screen";
+  }
+}
+/** Leave the in-window fallback mode (browser full screen is left via exitFullscreen). */
+function exitCodeMax() {
+  document.querySelectorAll(".code-viewer.code-max").forEach((v) => v.classList.remove("code-max"));
+  document.body.classList.remove("code-max-open");
+  syncFullscreenButtons();
+}
+function toggleCodeFullscreen(viewer) {
+  if (codeIsFull(viewer)) {
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    exitCodeMax();
+    return;
+  }
+  // Fallback where element full screen is unavailable (e.g. iPhone Safari): fill the window.
+  const fillWindow = () => {
+    viewer.classList.add("code-max");
+    document.body.classList.add("code-max-open");
+    syncFullscreenButtons();
+  };
+  if (!document.fullscreenEnabled || !viewer.requestFullscreen) return fillWindow();
+  // Some embedded browsers never answer the request; don't leave the click doing nothing.
+  let settled = false;
+  viewer.requestFullscreen().then(
+    () => { settled = true; exitCodeMax(); }, // real full screen won: drop any fallback
+    () => { settled = true; fillWindow(); }
+  );
+  setTimeout(() => { if (!settled && document.fullscreenElement !== viewer) fillWindow(); }, 700);
+}
+function wireFullscreen(bar, viewer) {
+  const btn = bar.querySelector("[data-fs]");
+  if (btn) btn.onclick = () => toggleCodeFullscreen(viewer);
+  syncFullscreenButtons();
+}
+/** Leaving a page (e.g. browser Back) while full screen: drop back to normal. */
+function leaveFullscreen() {
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  exitCodeMax();
+}
+
 function wireCopy(bar, text) {
   const btn = bar.querySelector("[data-copy]");
   if (!btn) return;
@@ -483,7 +573,7 @@ function initLightbox() {
   const lb = $("#lightbox");
   lb.addEventListener("click", closeLightbox);
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") { closeLightbox(); closeNav(); }
+    if (e.key === "Escape") { closeLightbox(); closeNav(); exitCodeMax(); }
   });
 }
 function openLightbox(url, alt) {
@@ -499,5 +589,6 @@ function closeLightbox() {
 /* ---------------- boot ---------------- */
 document.addEventListener("DOMContentLoaded", () => {
   $("#search").addEventListener("input", (e) => { renderSidebar(e.target.value); });
+  document.addEventListener("fullscreenchange", syncFullscreenButtons);
   load();
 });
