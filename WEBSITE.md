@@ -40,7 +40,7 @@ generator).
 
 ```bash
 node scripts/generate-index.mjs      # refresh the index after adding files
-python3 -m http.server 8099          # then open http://localhost:8099
+node scripts/serve.mjs                # then open http://localhost:8099 (pages like /course/lecture/16 work too)
 ```
 
 On localhost the site loads files from disk instead of the CDN, so unpushed

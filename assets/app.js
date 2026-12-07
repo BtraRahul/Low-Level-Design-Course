@@ -36,7 +36,7 @@ function encodePath(p) {
  */
 function fileUrl(p) {
   const r = state.data && state.data.repo;
-  if (IS_LOCAL || !r || !r.owner) return encodePath(p);
+  if (IS_LOCAL || !r || !r.owner) return "/" + encodePath(p);
   return `https://cdn.jsdelivr.net/gh/${r.owner}/${r.repo}@${r.ref}/${encodePath(p)}`;
 }
 function githubUrl(p) {
@@ -114,7 +114,7 @@ async function load() {
   initNav();
   initLightbox();
   try {
-    const res = await fetch("assets/content.json", { cache: "no-cache" });
+    const res = await fetch("/assets/content.json", { cache: "no-cache" });
     if (!res.ok) throw new Error(`content.json → HTTP ${res.status}`);
     state.data = await res.json();
   } catch (err) {
@@ -127,7 +127,8 @@ async function load() {
   const r = state.data.repo;
   if (r && r.url) $("#repoLink").href = r.url;
   renderSidebar();
-  window.addEventListener("hashchange", route);
+  window.addEventListener("popstate", route);
+  document.addEventListener("click", onLinkClick);
   window.addEventListener("resize", () => state.activeTab && moveIndicator(state.activeTab));
   route();
 }
@@ -156,7 +157,7 @@ function navItem(sec, numLabel) {
   const title = sec.num ? stripLecture(sec.title) : sec.title;
   const btn = el("button", {
     className: "lec-item" + (sec.id === state.activeId ? " active" : ""),
-    onclick: () => { location.hash = `#/s/${encodeURIComponent(sec.id)}`; closeNav(); },
+    onclick: () => { navigate(sectionPath(sec)); closeNav(); },
   });
   btn.dataset.id = sec.id;
   if (numLabel) btn.append(el("div", { className: "lec-num" }, numLabel));
@@ -175,13 +176,50 @@ function markActive() {
 }
 
 /* ---------------- routing ---------------- */
+/** "PracticeProblems" / "Hackathon 01" -> "practice-problems" / "hackathon-01". */
+function slugify(id) {
+  return String(id)
+    .replace(/([a-z0-9])([A-Z])/g, "$1-$2")
+    .replace(/[^A-Za-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")
+    .toLowerCase();
+}
+/** Lectures live at /course/lecture/<n>; other sections at /course/<slug>. */
+function sectionPath(sec) {
+  return sec.num ? `/course/lecture/${sec.num}` : `/course/${slugify(sec.id)}`;
+}
+function navigate(path) {
+  if (path !== location.pathname) history.pushState(null, "", path);
+  route();
+}
+/** Same-site links marked data-link change the route without a page reload. */
+function onLinkClick(e) {
+  const a = e.target.closest && e.target.closest("a[data-link]");
+  if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  navigate(a.getAttribute("href"));
+}
+function findSection(path) {
+  const lec = path.match(/^\/course\/lecture\/0*(\d+)\/?$/);
+  if (lec) return state.data.lectures.find((l) => l.num === Number(lec[1]));
+  const other = path.match(/^\/course\/([^/]+)\/?$/);
+  if (other) return state.data.extras.find((x) => slugify(x.id) === other[1].toLowerCase());
+  return null;
+}
 function route() {
-  const m = location.hash.match(/^#\/s\/(.+)$/);
-  if (m) {
-    const id = decodeURIComponent(m[1]);
-    const sec = allSections().find((s) => s.id === id);
-    if (sec) return renderSection(sec);
+  // Old links (#/s/Lecture%2016) move to the new path form.
+  const old = location.hash.match(/^#\/s\/(.+)$/);
+  if (old) {
+    const sec = allSections().find((s) => s.id === decodeURIComponent(old[1]));
+    history.replaceState(null, "", sec ? sectionPath(sec) : "/");
   }
+  const sec = findSection(location.pathname);
+  if (sec) {
+    document.title = `${sec.title || sec.id} · LLD Notes`;
+    return renderSection(sec);
+  }
+  if (location.pathname !== "/") history.replaceState(null, "", "/");
+  document.title = "LLD Notes — Low Level Design Course";
   renderHome();
 }
 /** Swap the main view's content with an entrance animation. */
@@ -244,7 +282,7 @@ function card(sec, kicker, index) {
   if (sec.java.length) tags.append(el("span", { className: "pill java" }, "Java"));
   const c = el("button", {
     className: "card",
-    onclick: () => { location.hash = `#/s/${encodeURIComponent(sec.id)}`; },
+    onclick: () => navigate(sectionPath(sec)),
   }, [
     el("div", { className: "c-num" }, kicker),
     el("div", { className: "c-title" }, title || sec.id),
@@ -259,7 +297,7 @@ function renderSection(sec) {
   state.activeId = sec.id;
   markActive();
   $("#crumbs").replaceChildren(
-    el("a", { href: "#/", className: "crumb-link" }, "Home"),
+    el("a", { href: "/", className: "crumb-link", "data-link": "1" }, "Home"),
     document.createTextNode("  ›  "),
     el("b", {}, sec.id)
   );
