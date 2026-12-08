@@ -70,7 +70,21 @@ function initTheme() {
     try { localStorage.setItem("lld-theme", next); } catch {}
   });
 }
-function closeNav() { document.body.classList.remove("nav-open"); syncNavButton(); }
+function closeNav() { document.body.classList.remove("nav-open"); endPeek(); syncNavButton(); }
+
+/**
+ * Slide the floating (hover) sidebar away. It stays out of the page layout
+ * until it has fully slid off, so the content never shifts underneath it.
+ */
+let peekEndTimer = 0;
+function endPeek() {
+  const b = document.body.classList;
+  if (!b.contains("sidebar-peek")) return;
+  b.remove("sidebar-peek");
+  b.add("sidebar-peek-closing");
+  clearTimeout(peekEndTimer);
+  peekEndTimer = setTimeout(() => b.remove("sidebar-peek-closing"), REDUCED_MOTION ? 0 : 350);
+}
 
 /** Is the lecture list showing right now (desktop: not collapsed; phone: slid open)? */
 function sidebarVisible() {
@@ -89,6 +103,8 @@ function toggleSidebar() {
   if (MOBILE.matches) {
     document.body.classList.toggle("nav-open");
   } else {
+    clearTimeout(peekEndTimer);
+    document.body.classList.remove("sidebar-peek", "sidebar-peek-closing");
     const collapsed = document.body.classList.toggle("sidebar-collapsed");
     try { localStorage.setItem("lld-sidebar", collapsed ? "collapsed" : "open"); } catch {}
   }
@@ -100,12 +116,54 @@ function initNav() {
   if (saved === "collapsed") document.body.classList.add("sidebar-collapsed");
   $("#menuBtn").addEventListener("click", toggleSidebar);
   $("#overlay").addEventListener("click", closeNav);
+  initSidebarPeek();
   MOBILE.addEventListener("change", syncNavButton);
   document.addEventListener("keydown", (e) => {
     const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable;
     if (e.key === "[" && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) toggleSidebar();
   });
   syncNavButton();
+}
+
+/**
+ * Desktop, sidebar collapsed: hovering the menu button slides the list out over
+ * the page; it hides again once the pointer has left both the button and the list.
+ */
+function initSidebarPeek() {
+  const canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
+  const btn = $("#menuBtn");
+  const bar = $("#sidebar");
+  const body = document.body;
+  let openTimer = 0;
+  let closeTimer = 0;
+  const eligible = () => canHover.matches && !MOBILE.matches && body.classList.contains("sidebar-collapsed");
+  const open = () => {
+    clearTimeout(closeTimer);
+    if (!eligible() || body.classList.contains("sidebar-peek")) return;
+    clearTimeout(peekEndTimer);
+    clearTimeout(openTimer);
+    openTimer = setTimeout(() => {
+      if (!eligible()) return;
+      const top = Math.max(0, $(".topbar").getBoundingClientRect().bottom);
+      body.style.setProperty("--topbar-h", `${Math.round(top)}px`);
+      body.classList.remove("sidebar-peek-closing");
+      body.classList.add("sidebar-peek");
+    }, 120);
+  };
+  const close = () => {
+    clearTimeout(openTimer);
+    closeTimer = setTimeout(() => {
+      // Keep it open while the search box has focus inside the list.
+      if (bar.contains(document.activeElement) && document.activeElement.matches("input")) return;
+      endPeek();
+    }, 300);
+  };
+  btn.addEventListener("mouseenter", open);
+  btn.addEventListener("mouseleave", close);
+  bar.addEventListener("mouseenter", () => clearTimeout(closeTimer));
+  bar.addEventListener("mouseleave", close);
+  bar.addEventListener("focusout", () => { if (!bar.matches(":hover")) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") endPeek(); });
 }
 
 /* ---------------- data load ---------------- */

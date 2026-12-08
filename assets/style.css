@@ -545,6 +545,28 @@ pre code.hljs { display: block; padding: 14px 16px; font-size: 13px; line-height
     visibility: hidden; /* also drops it from the Tab order once hidden */
     transition: margin-left var(--mid) var(--ease), visibility 0s linear var(--mid);
   }
+  /* Hovering the menu button while collapsed: the list floats over the page. */
+  body.sidebar-collapsed.sidebar-peek .sidebar,
+  body.sidebar-collapsed.sidebar-peek-closing .sidebar {
+    position: fixed;
+    left: 0;
+    /* Open under the top bar so the menu button stays visible and clickable (to pin it). */
+    top: var(--topbar-h, 60px);
+    height: calc(100vh - var(--topbar-h, 60px));
+    z-index: 30;
+    margin-left: 0;
+    border-top: 1px solid var(--border);
+    border-top-right-radius: 12px;
+    visibility: visible;
+    box-shadow: var(--shadow);
+    transition: margin-left var(--mid) var(--ease), visibility 0s linear 0s;
+  }
+  /* Sliding away: same floating box, so nothing in the page moves. */
+  body.sidebar-collapsed.sidebar-peek-closing .sidebar {
+    margin-left: calc(-1 * var(--sidebar-w));
+    visibility: hidden;
+    transition: margin-left var(--mid) var(--ease), visibility 0s linear var(--mid);
+  }
 }
 .overlay {
   position: fixed; inset: 0;
